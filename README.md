@@ -1,6 +1,5 @@
 # air-cooled-water-cooler-thermal-modelling
-Python-based thermal rating and parametric optimization of a finned-tube air cooler.
-Finned-Tube Air Cooler — Thermal Rating and Design Study
+
 Independent engineering project | Python | Heat Transfer | Fluid Flow
 Project overview
 A preliminary thermal-hydraulic model of a finned-tube water cooler, developed in Python and evaluated for a representative outdoor data-centre cooling application.
