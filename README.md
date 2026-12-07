@@ -16,4 +16,4 @@ Independent Python project to model a three-pass finned-tube water cooler for a 
 ## Key Finding
 A fin density of approximately 400 fins/m offered a practical balance between cooling performance and fan power.
 
-*Preliminary numerical study; experimental validation not yet documented.*
+*Preliminary numerical study; no experimental validation *
